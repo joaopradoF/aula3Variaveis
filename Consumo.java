@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class Consumo {
 
 	public static void main(String[] args) {
-		int distancia, valorCombustivel, consumo, custo;
+		double distancia, valorCombustivel, consumo, custo;
 		try (Scanner ler = new Scanner(System.in)) {
 			System.out.println("Digite a distância a ser percorrida em Km:");
 			distancia = ler.nextInt();
